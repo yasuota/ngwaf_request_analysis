@@ -1,0 +1,6 @@
+output/
+.DS_Store
+**/.DS_Store
+.vscode
+downloads/
+log/
